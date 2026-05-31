@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "symbol": "As",
+  "name": "Arsenic",
+  "atomic_number": 33,
+  "atomic_mass": 71.0,
+  "category": "Metalloid",
+  "state": "SOLID",
+  "electron_configuration": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p3",
+  "protons": 33,
+  "neutrons": 38,
+  "electrons": 33,
+  "shells": [
+    2,
+    8,
+    18,
+    5
+  ],
+  "period": 4,
+  "group": 15,
+  "grid_row": 4,
+  "grid_column": 15,
+  "series": "main"
+}

@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "symbol": "Tb",
+  "name": "Terbium",
+  "atomic_number": 65,
+  "atomic_mass": 148.0,
+  "category": "Lanthanide",
+  "state": "SOLID",
+  "electron_configuration": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f9",
+  "protons": 65,
+  "neutrons": 83,
+  "electrons": 65,
+  "shells": [
+    2,
+    8,
+    18,
+    27,
+    8,
+    2
+  ],
+  "period": 6,
+  "group": 3,
+  "grid_row": 8,
+  "grid_column": 11,
+  "series": "lanthanide"
+}

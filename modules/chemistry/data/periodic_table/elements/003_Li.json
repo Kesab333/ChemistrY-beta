@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "symbol": "Li",
+  "name": "Lithium",
+  "atomic_number": 3,
+  "atomic_mass": 6.94,
+  "category": "Alkali Metal",
+  "state": "SOLID",
+  "electron_configuration": "1s2 2s1",
+  "protons": 3,
+  "neutrons": 4,
+  "electrons": 3,
+  "shells": [
+    2,
+    1
+  ],
+  "period": 2,
+  "group": 1,
+  "grid_row": 2,
+  "grid_column": 1,
+  "series": "main"
+}

@@ -1,0 +1,73 @@
+{
+  "theme_preference": "light",
+  "active_application": "chemistry",
+  "settings": {
+    "chemistry": {
+      "chemistry_navigation": {
+        "last_domain": null,
+        "last_subdomain": null,
+        "last_content_section": null
+      }
+    }
+  },
+  "applications": {
+    "chemistry": {
+      "user_email": null,
+      "device_id": null,
+      "access_granted": null,
+      "access_message": null,
+      "license_status": null,
+      "license_type": null,
+      "license_expires_at": null,
+      "days_remaining": null,
+      "current_device_name": null,
+      "device_changes_used": null,
+      "max_device_changes": null,
+      "remaining_device_changes": null,
+      "last_five_day_warning_at": null,
+      "final_warning_shown_at": null,
+      "final_warning_pending": false,
+      "last_verified_at": null,
+      "last_online_check_at": null,
+      "last_heartbeat_at": null,
+      "update": {
+        "current_version": "",
+        "latest_version": "",
+        "update_available": false,
+        "is_mandatory": false,
+        "download_url": "",
+        "release_notes": "",
+        "checked_at": null,
+        "error_message": null
+      }
+    }
+  },
+  "user_email": null,
+  "device_id": null,
+  "access_granted": null,
+  "access_message": null,
+  "license_status": null,
+  "license_type": null,
+  "license_expires_at": null,
+  "days_remaining": null,
+  "current_device_name": null,
+  "device_changes_used": null,
+  "max_device_changes": null,
+  "remaining_device_changes": null,
+  "last_five_day_warning_at": null,
+  "final_warning_shown_at": null,
+  "final_warning_pending": false,
+  "last_verified_at": null,
+  "last_online_check_at": null,
+  "last_heartbeat_at": null,
+  "update": {
+    "current_version": "",
+    "latest_version": "",
+    "update_available": false,
+    "is_mandatory": false,
+    "download_url": "",
+    "release_notes": "",
+    "checked_at": null,
+    "error_message": null
+  }
+}

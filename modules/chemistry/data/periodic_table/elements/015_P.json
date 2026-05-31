@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "symbol": "P",
+  "name": "Phosphorus",
+  "atomic_number": 15,
+  "atomic_mass": 30.974,
+  "category": "Nonmetal",
+  "state": "SOLID",
+  "electron_configuration": "1s2 2s2 2p6 3s2 3p3",
+  "protons": 15,
+  "neutrons": 16,
+  "electrons": 15,
+  "shells": [
+    2,
+    8,
+    5
+  ],
+  "period": 3,
+  "group": 15,
+  "grid_row": 3,
+  "grid_column": 15,
+  "series": "main"
+}

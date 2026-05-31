@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "symbol": "Nb",
+  "name": "Niobium",
+  "atomic_number": 41,
+  "atomic_mass": 93.0,
+  "category": "Transition Metal",
+  "state": "SOLID",
+  "electron_configuration": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d3",
+  "protons": 41,
+  "neutrons": 52,
+  "electrons": 41,
+  "shells": [
+    2,
+    8,
+    18,
+    11,
+    2
+  ],
+  "period": 5,
+  "group": 5,
+  "grid_row": 5,
+  "grid_column": 5,
+  "series": "main"
+}

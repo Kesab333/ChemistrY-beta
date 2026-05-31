@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "symbol": "Pd",
+  "name": "Palladium",
+  "atomic_number": 46,
+  "atomic_mass": 105.0,
+  "category": "Transition Metal",
+  "state": "SOLID",
+  "electron_configuration": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d8",
+  "protons": 46,
+  "neutrons": 59,
+  "electrons": 46,
+  "shells": [
+    2,
+    8,
+    18,
+    16,
+    2
+  ],
+  "period": 5,
+  "group": 10,
+  "grid_row": 5,
+  "grid_column": 10,
+  "series": "main"
+}

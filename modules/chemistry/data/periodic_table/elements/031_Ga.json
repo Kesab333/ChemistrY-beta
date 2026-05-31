@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "symbol": "Ga",
+  "name": "Gallium",
+  "atomic_number": 31,
+  "atomic_mass": 67.0,
+  "category": "Post-transition Metal",
+  "state": "SOLID",
+  "electron_configuration": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p1",
+  "protons": 31,
+  "neutrons": 36,
+  "electrons": 31,
+  "shells": [
+    2,
+    8,
+    18,
+    3
+  ],
+  "period": 4,
+  "group": 13,
+  "grid_row": 4,
+  "grid_column": 13,
+  "series": "main"
+}

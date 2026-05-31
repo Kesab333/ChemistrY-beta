@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "symbol": "Y",
+  "name": "Yttrium",
+  "atomic_number": 39,
+  "atomic_mass": 84.0,
+  "category": "Transition Metal",
+  "state": "SOLID",
+  "electron_configuration": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d1",
+  "protons": 39,
+  "neutrons": 45,
+  "electrons": 39,
+  "shells": [
+    2,
+    8,
+    18,
+    9,
+    2
+  ],
+  "period": 5,
+  "group": 3,
+  "grid_row": 5,
+  "grid_column": 3,
+  "series": "main"
+}

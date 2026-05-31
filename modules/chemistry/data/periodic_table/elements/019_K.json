@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "symbol": "K",
+  "name": "Potassium",
+  "atomic_number": 19,
+  "atomic_mass": 39.098,
+  "category": "Alkali Metal",
+  "state": "SOLID",
+  "electron_configuration": "1s2 2s2 2p6 3s2 3p6 4s1",
+  "protons": 19,
+  "neutrons": 20,
+  "electrons": 19,
+  "shells": [
+    2,
+    8,
+    8,
+    1
+  ],
+  "period": 4,
+  "group": 1,
+  "grid_row": 4,
+  "grid_column": 1,
+  "series": "main"
+}

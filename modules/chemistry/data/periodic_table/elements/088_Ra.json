@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "symbol": "Ra",
+  "name": "Radium",
+  "atomic_number": 88,
+  "atomic_mass": 222.0,
+  "category": "Alkaline Earth Metal",
+  "state": "SOLID",
+  "electron_configuration": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f14 5d10 6p6 7s2",
+  "protons": 88,
+  "neutrons": 134,
+  "electrons": 88,
+  "shells": [
+    2,
+    8,
+    18,
+    32,
+    18,
+    8,
+    2
+  ],
+  "period": 7,
+  "group": 2,
+  "grid_row": 7,
+  "grid_column": 2,
+  "series": "main"
+}

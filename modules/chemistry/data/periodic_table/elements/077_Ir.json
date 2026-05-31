@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "symbol": "Ir",
+  "name": "Iridium",
+  "atomic_number": 77,
+  "atomic_mass": 176.0,
+  "category": "Transition Metal",
+  "state": "SOLID",
+  "electron_configuration": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f14 5d7",
+  "protons": 77,
+  "neutrons": 99,
+  "electrons": 77,
+  "shells": [
+    2,
+    8,
+    18,
+    32,
+    15,
+    2
+  ],
+  "period": 6,
+  "group": 9,
+  "grid_row": 6,
+  "grid_column": 9,
+  "series": "main"
+}

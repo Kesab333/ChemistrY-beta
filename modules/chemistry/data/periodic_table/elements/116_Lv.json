@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "symbol": "Lv",
+  "name": "Livermorium",
+  "atomic_number": 116,
+  "atomic_mass": 292.0,
+  "category": "Post-transition Metal",
+  "state": "UNKNOWN",
+  "electron_configuration": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f14 5d10 6p6 7s2 5f14 6d10 7p4",
+  "protons": 116,
+  "neutrons": 176,
+  "electrons": 116,
+  "shells": [
+    2,
+    8,
+    18,
+    32,
+    32,
+    18,
+    6
+  ],
+  "period": 7,
+  "group": 16,
+  "grid_row": 7,
+  "grid_column": 16,
+  "series": "main"
+}

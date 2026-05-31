@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "symbol": "O",
+  "name": "Oxygen",
+  "atomic_number": 8,
+  "atomic_mass": 15.999,
+  "category": "Nonmetal",
+  "state": "GAS",
+  "electron_configuration": "1s2 2s2 2p4",
+  "protons": 8,
+  "neutrons": 8,
+  "electrons": 8,
+  "shells": [
+    2,
+    6
+  ],
+  "period": 2,
+  "group": 16,
+  "grid_row": 2,
+  "grid_column": 16,
+  "series": "main"
+}

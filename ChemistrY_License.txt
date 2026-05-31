@@ -1,0 +1,81 @@
+﻿CHEMISTRY SOFTWARE LICENSE AGREEMENT Version 1.0 Effective Date:
+2026-03-20
+
+1.  DEFINITIONS
+
+â€œSoftwareâ€ refers to ChemistrY Simulation Software, including all modules,
+features, updates, and documentation. â€œDeveloperâ€ refers to Yash
+Vardhan Jha. â€œUserâ€ refers to any individual or organization using the
+Software. â€œLicenseâ€ refers to this agreement governing usage of the
+Software.
+
+2.  LICENSE GRANT
+
+The Developer grants the User a limited, non-exclusive,
+non-transferable, revocable license to: - Install and use the Software
+for educational, research, and personal purposes - Run simulations and
+generate outputs - Use features including calculator, graphing, physics
+simulations, and analysis tools
+
+3.  RESTRICTIONS
+
+The User shall NOT: - Modify, reverse engineer, decompile, or
+disassemble the Software - Redistribute, sell, sublicense, or
+commercially exploit the Software without permission - Remove or alter
+copyright notices or branding - Use the Software for illegal or harmful
+activities
+
+4.  INTELLECTUAL PROPERTY
+
+The Software is the exclusive property of the Developer. All rights,
+title, and interest remain with the Developer. This license does NOT
+transfer ownership.
+
+5.  LICENSE TYPES
+
+-   Free License â†’ Personal use
+-   Student License â†’ Academic use
+-   Professional License â†’ Full features
+-   Enterprise License â†’ Multi-user access
+
+6.  ACTIVATION
+
+Software may require login and license validation. Access may be revoked
+if misuse is detected.
+
+7.  UPDATES
+
+Updates and feature changes may occur at any time.
+
+8.  DATA & PRIVACY
+
+Minimal data may be collected for authentication and performance
+improvements.
+
+9.  DISCLAIMER
+
+Software is provided â€œAS ISâ€ without warranties.
+
+10. LIMITATION OF LIABILITY
+
+Developer is not responsible for damages, data loss, or incorrect
+results.
+
+11. TERMINATION
+
+License terminates if terms are violated.
+
+12. GOVERNING LAW
+
+This agreement is governed by the laws of India.
+
+13. CONTACT
+
+Developer: Yash Vardhan Jha
+
+14. ACCEPTANCE
+
+By installing or using the Software, the User agrees to this License.
+
+Â© 2026 Yash Vardhan Jha. All rights reserved.
+

@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "symbol": "Ge",
+  "name": "Germanium",
+  "atomic_number": 32,
+  "atomic_mass": 69.0,
+  "category": "Metalloid",
+  "state": "SOLID",
+  "electron_configuration": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p2",
+  "protons": 32,
+  "neutrons": 37,
+  "electrons": 32,
+  "shells": [
+    2,
+    8,
+    18,
+    4
+  ],
+  "period": 4,
+  "group": 14,
+  "grid_row": 4,
+  "grid_column": 14,
+  "series": "main"
+}

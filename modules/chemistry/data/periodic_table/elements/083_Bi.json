@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "symbol": "Bi",
+  "name": "Bismuth",
+  "atomic_number": 83,
+  "atomic_mass": 209.0,
+  "category": "Post-transition Metal",
+  "state": "SOLID",
+  "electron_configuration": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f14 5d10 6p3",
+  "protons": 83,
+  "neutrons": 126,
+  "electrons": 83,
+  "shells": [
+    2,
+    8,
+    18,
+    32,
+    18,
+    5
+  ],
+  "period": 6,
+  "group": 15,
+  "grid_row": 6,
+  "grid_column": 15,
+  "series": "main"
+}

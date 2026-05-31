@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "symbol": "Rb",
+  "name": "Rubidium",
+  "atomic_number": 37,
+  "atomic_mass": 80.0,
+  "category": "Alkali Metal",
+  "state": "SOLID",
+  "electron_configuration": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s1",
+  "protons": 37,
+  "neutrons": 43,
+  "electrons": 37,
+  "shells": [
+    2,
+    8,
+    18,
+    8,
+    1
+  ],
+  "period": 5,
+  "group": 1,
+  "grid_row": 5,
+  "grid_column": 1,
+  "series": "main"
+}

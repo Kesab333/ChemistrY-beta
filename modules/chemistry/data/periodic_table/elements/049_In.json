@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "symbol": "In",
+  "name": "Indium",
+  "atomic_number": 49,
+  "atomic_mass": 112.0,
+  "category": "Post-transition Metal",
+  "state": "SOLID",
+  "electron_configuration": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p1",
+  "protons": 49,
+  "neutrons": 63,
+  "electrons": 49,
+  "shells": [
+    2,
+    8,
+    18,
+    18,
+    3
+  ],
+  "period": 5,
+  "group": 13,
+  "grid_row": 5,
+  "grid_column": 13,
+  "series": "main"
+}

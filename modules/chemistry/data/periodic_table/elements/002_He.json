@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "symbol": "He",
+  "name": "Helium",
+  "atomic_number": 2,
+  "atomic_mass": 4.003,
+  "category": "Noble Gas",
+  "state": "GAS",
+  "electron_configuration": "1s2",
+  "protons": 2,
+  "neutrons": 2,
+  "electrons": 2,
+  "shells": [
+    2
+  ],
+  "period": 1,
+  "group": 18,
+  "grid_row": 1,
+  "grid_column": 18,
+  "series": "main"
+}

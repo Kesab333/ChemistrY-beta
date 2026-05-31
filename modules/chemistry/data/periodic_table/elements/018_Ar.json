@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "symbol": "Ar",
+  "name": "Argon",
+  "atomic_number": 18,
+  "atomic_mass": 39.948,
+  "category": "Noble Gas",
+  "state": "GAS",
+  "electron_configuration": "1s2 2s2 2p6 3s2 3p6",
+  "protons": 18,
+  "neutrons": 22,
+  "electrons": 18,
+  "shells": [
+    2,
+    8,
+    8
+  ],
+  "period": 3,
+  "group": 18,
+  "grid_row": 3,
+  "grid_column": 18,
+  "series": "main"
+}

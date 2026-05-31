@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "symbol": "La",
+  "name": "Lanthanum",
+  "atomic_number": 57,
+  "atomic_mass": 130.0,
+  "category": "Lanthanide",
+  "state": "SOLID",
+  "electron_configuration": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f1",
+  "protons": 57,
+  "neutrons": 73,
+  "electrons": 57,
+  "shells": [
+    2,
+    8,
+    18,
+    19,
+    8,
+    2
+  ],
+  "period": 6,
+  "group": 3,
+  "grid_row": 6,
+  "grid_column": 3,
+  "series": "main"
+}

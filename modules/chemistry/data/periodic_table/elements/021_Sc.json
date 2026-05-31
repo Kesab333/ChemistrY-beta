@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "symbol": "Sc",
+  "name": "Scandium",
+  "atomic_number": 21,
+  "atomic_mass": 45.0,
+  "category": "Transition Metal",
+  "state": "SOLID",
+  "electron_configuration": "1s2 2s2 2p6 3s2 3p6 4s2 3d1",
+  "protons": 21,
+  "neutrons": 24,
+  "electrons": 21,
+  "shells": [
+    2,
+    8,
+    9,
+    2
+  ],
+  "period": 4,
+  "group": 3,
+  "grid_row": 4,
+  "grid_column": 3,
+  "series": "main"
+}

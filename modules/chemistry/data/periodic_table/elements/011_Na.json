@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "symbol": "Na",
+  "name": "Sodium",
+  "atomic_number": 11,
+  "atomic_mass": 22.99,
+  "category": "Alkali Metal",
+  "state": "SOLID",
+  "electron_configuration": "1s2 2s2 2p6 3s1",
+  "protons": 11,
+  "neutrons": 12,
+  "electrons": 11,
+  "shells": [
+    2,
+    8,
+    1
+  ],
+  "period": 3,
+  "group": 1,
+  "grid_row": 3,
+  "grid_column": 1,
+  "series": "main"
+}

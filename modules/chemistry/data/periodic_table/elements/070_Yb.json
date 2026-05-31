@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "symbol": "Yb",
+  "name": "Ytterbium",
+  "atomic_number": 70,
+  "atomic_mass": 160.0,
+  "category": "Lanthanide",
+  "state": "SOLID",
+  "electron_configuration": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f14",
+  "protons": 70,
+  "neutrons": 90,
+  "electrons": 70,
+  "shells": [
+    2,
+    8,
+    18,
+    32,
+    8,
+    2
+  ],
+  "period": 6,
+  "group": 3,
+  "grid_row": 8,
+  "grid_column": 16,
+  "series": "lanthanide"
+}

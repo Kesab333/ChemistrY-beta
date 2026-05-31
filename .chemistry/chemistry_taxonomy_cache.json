@@ -1,0 +1,871 @@
+{
+  "metadata": {
+    "taxonomy_version": "1.0",
+    "schema_version": "1.1",
+    "last_updated": "2026-04-06",
+    "retired_ids": []
+  },
+  "domains": [
+    {
+      "domain_id": "organic",
+      "domain_label": "Organic",
+      "icon_path": "assets/icons/organic.svg",
+      "theme_color": "#4CAF50",
+      "ordering_index": 1,
+      "feature_flags": [],
+      "domain_tools": [],
+      "subdomains": [
+        {
+          "subdomain_id": "hydrocarbons",
+          "label": "Hydrocarbons",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 1,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "functional_groups",
+          "label": "Functional Groups",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 2,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "isomerism",
+          "label": "Isomerism",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 3,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "reaction_mechanisms",
+          "label": "Reaction Mechanisms",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 4,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "stereochemistry",
+          "label": "Stereochemistry",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 5,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "aromatic_compounds",
+          "label": "Aromatic Compounds",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 6,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "alcohols_phenols_and_ethers",
+          "label": "Alcohols, Phenols, and Ethers",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 7,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "aldehydes_and_ketones",
+          "label": "Aldehydes and Ketones",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 8,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "carboxylic_acids",
+          "label": "Carboxylic Acids",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 9,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "amines",
+          "label": "Amines",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 10,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "organic_biomolecules",
+          "label": "Biomolecules",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 11,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "organic_polymers",
+          "label": "Polymers",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 12,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "medicinal_chemistry",
+          "label": "Medicinal Chemistry",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 13,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "natural_products",
+          "label": "Natural Products",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 14,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "green_organic_chemistry",
+          "label": "Green Organic Chemistry",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 15,
+          "feature_flags": []
+        }
+      ]
+    },
+    {
+      "domain_id": "inorganic",
+      "domain_label": "Inorganic",
+      "icon_path": "assets/icons/inorganic.svg",
+      "theme_color": "#3F88C5",
+      "ordering_index": 2,
+      "feature_flags": [],
+      "domain_tools": [
+        {
+          "tool_id": "periodic_table",
+          "label": "Periodic Table",
+          "icon_path": "assets/icons/periodic_table.svg",
+          "launch_handler": "open_periodic_table",
+          "ordering_index": 1,
+          "feature_flags": []
+        }
+      ],
+      "subdomains": [
+        {
+          "subdomain_id": "atomic_structure",
+          "label": "Atomic Structure",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 1,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "chemical_bonding",
+          "label": "Chemical Bonding",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 2,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "coordination_chemistry",
+          "label": "Coordination Chemistry",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 3,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "crystal_field_theory",
+          "label": "Crystal Field Theory",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 4,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "solid_state_chemistry",
+          "label": "Solid State Chemistry",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 5,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "metallurgy",
+          "label": "Metallurgy",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 6,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "organometallic_chemistry",
+          "label": "Organometallic Chemistry",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 7,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "bioinorganic_chemistry",
+          "label": "Bioinorganic Chemistry",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 8,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "acid_base_chemistry",
+          "label": "Acid-Base Chemistry",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 9,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "redox_chemistry",
+          "label": "Redox Chemistry",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 10,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "materials_inorganic",
+          "label": "Materials Inorganic",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 11,
+          "feature_flags": []
+        }
+      ]
+    },
+    {
+      "domain_id": "physical",
+      "domain_label": "Physical",
+      "icon_path": "assets/icons/physical.svg",
+      "theme_color": "#8E44AD",
+      "ordering_index": 3,
+      "feature_flags": [],
+      "domain_tools": [],
+      "subdomains": [
+        {
+          "subdomain_id": "thermodynamics",
+          "label": "Thermodynamics",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 1,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "chemical_kinetics",
+          "label": "Chemical Kinetics",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 2,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "chemical_equilibrium",
+          "label": "Chemical Equilibrium",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 3,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "electrochemistry",
+          "label": "Electrochemistry",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 4,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "quantum_chemistry",
+          "label": "Quantum Chemistry",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 5,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "statistical_mechanics",
+          "label": "Statistical Mechanics",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 6,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "surface_chemistry",
+          "label": "Surface Chemistry",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 7,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "photochemistry",
+          "label": "Photochemistry",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 8,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "physical_spectroscopy",
+          "label": "Spectroscopy",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 9,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "transport_phenomena",
+          "label": "Transport Phenomena",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 10,
+          "feature_flags": []
+        }
+      ]
+    },
+    {
+      "domain_id": "analytical",
+      "domain_label": "Analytical",
+      "icon_path": "assets/icons/analytical.svg",
+      "theme_color": "#E67E22",
+      "ordering_index": 4,
+      "feature_flags": [],
+      "domain_tools": [],
+      "subdomains": [
+        {
+          "subdomain_id": "qualitative_analysis",
+          "label": "Qualitative Analysis",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 1,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "quantitative_analysis",
+          "label": "Quantitative Analysis",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 2,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "titration_methods",
+          "label": "Titration Methods",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 3,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "chromatography",
+          "label": "Chromatography",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 4,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "analytical_spectroscopy",
+          "label": "Spectroscopy",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 5,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "electroanalytical_methods",
+          "label": "Electroanalytical Methods",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 6,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "thermal_analysis",
+          "label": "Thermal Analysis",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 7,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "mass_spectrometry",
+          "label": "Mass Spectrometry",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 8,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "sensor_chemistry",
+          "label": "Sensor Chemistry",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 9,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "analytical_data_analysis",
+          "label": "Data Analysis",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 10,
+          "feature_flags": []
+        }
+      ]
+    },
+    {
+      "domain_id": "biochemistry",
+      "domain_label": "Biochemistry",
+      "icon_path": "assets/icons/biochemistry.svg",
+      "theme_color": "#D64550",
+      "ordering_index": 5,
+      "feature_flags": [],
+      "domain_tools": [],
+      "subdomains": [
+        {
+          "subdomain_id": "biochemical_biomolecules",
+          "label": "Biomolecules",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 1,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "enzymology",
+          "label": "Enzymology",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 2,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "metabolism",
+          "label": "Metabolism",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 3,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "molecular_biology",
+          "label": "Molecular Biology",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 4,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "dna_and_rna",
+          "label": "DNA and RNA",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 5,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "protein_structure",
+          "label": "Protein Structure",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 6,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "bioenergetics",
+          "label": "Bioenergetics",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 7,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "biotechnology",
+          "label": "Biotechnology",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 8,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "clinical_biochemistry",
+          "label": "Clinical Biochemistry",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 9,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "immunochemistry",
+          "label": "Immunochemistry",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 10,
+          "feature_flags": []
+        }
+      ]
+    },
+    {
+      "domain_id": "materials",
+      "domain_label": "Materials",
+      "icon_path": "assets/icons/materials.svg",
+      "theme_color": "#16A085",
+      "ordering_index": 6,
+      "feature_flags": [],
+      "domain_tools": [],
+      "subdomains": [
+        {
+          "subdomain_id": "nanomaterials",
+          "label": "Nanomaterials",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 1,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "materials_polymers",
+          "label": "Polymers",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 2,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "ceramics",
+          "label": "Ceramics",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 3,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "composite_materials",
+          "label": "Composite Materials",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 4,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "electronic_materials",
+          "label": "Electronic Materials",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 5,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "magnetic_materials",
+          "label": "Magnetic Materials",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 6,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "optical_materials",
+          "label": "Optical Materials",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 7,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "energy_materials",
+          "label": "Energy Materials",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 8,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "biomaterials",
+          "label": "Biomaterials",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 9,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "smart_materials",
+          "label": "Smart Materials",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 10,
+          "feature_flags": []
+        }
+      ]
+    },
+    {
+      "domain_id": "environmental",
+      "domain_label": "Environmental",
+      "icon_path": "assets/icons/environmental.svg",
+      "theme_color": "#27AE60",
+      "ordering_index": 7,
+      "feature_flags": [],
+      "domain_tools": [],
+      "subdomains": [
+        {
+          "subdomain_id": "atmospheric_chemistry",
+          "label": "Atmospheric Chemistry",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 1,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "water_chemistry",
+          "label": "Water Chemistry",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 2,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "soil_chemistry",
+          "label": "Soil Chemistry",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 3,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "pollution_chemistry",
+          "label": "Pollution Chemistry",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 4,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "waste_management",
+          "label": "Waste Management",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 5,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "environmental_green_chemistry",
+          "label": "Green Chemistry",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 6,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "environmental_toxicology",
+          "label": "Environmental Toxicology",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 7,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "climate_chemistry",
+          "label": "Climate Chemistry",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 8,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "biogeochemical_cycles",
+          "label": "Biogeochemical Cycles",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 9,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "environmental_monitoring",
+          "label": "Environmental Monitoring",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 10,
+          "feature_flags": []
+        }
+      ]
+    },
+    {
+      "domain_id": "industrial",
+      "domain_label": "Industrial",
+      "icon_path": "assets/icons/industrial.svg",
+      "theme_color": "#9B59B6",
+      "ordering_index": 8,
+      "feature_flags": [],
+      "domain_tools": [],
+      "subdomains": [
+        {
+          "subdomain_id": "chemical_manufacturing",
+          "label": "Chemical Manufacturing",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 1,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "petrochemicals",
+          "label": "Petrochemicals",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 2,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "industrial_polymer_production",
+          "label": "Polymer Production",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 3,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "fertilizer_industry",
+          "label": "Fertilizer Industry",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 4,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "cement_industry",
+          "label": "Cement Industry",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 5,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "pharmaceutical_industry",
+          "label": "Pharmaceutical Industry",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 6,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "process_engineering",
+          "label": "Process Engineering",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 7,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "industrial_catalysis",
+          "label": "Catalysis",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 8,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "industrial_safety",
+          "label": "Industrial Safety",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 9,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "quality_control",
+          "label": "Quality Control",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 10,
+          "feature_flags": []
+        }
+      ]
+    },
+    {
+      "domain_id": "computational",
+      "domain_label": "Computational",
+      "icon_path": "assets/icons/computational.svg",
+      "theme_color": "#2980B9",
+      "ordering_index": 9,
+      "feature_flags": [],
+      "domain_tools": [],
+      "subdomains": [
+        {
+          "subdomain_id": "molecular_modeling",
+          "label": "Molecular Modeling",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 1,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "quantum_simulations",
+          "label": "Quantum Simulations",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 2,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "molecular_dynamics",
+          "label": "Molecular Dynamics",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 3,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "density_functional_theory",
+          "label": "Density Functional Theory",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 4,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "drug_design",
+          "label": "Drug Design",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 5,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "reaction_simulation",
+          "label": "Reaction Simulation",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 6,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "materials_simulation",
+          "label": "Materials Simulation",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 7,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "ai_in_chemistry",
+          "label": "AI in Chemistry",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 8,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "chemistry_visualization_tools",
+          "label": "Visualization Tools",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 9,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "chemistry_data_science",
+          "label": "Data Science",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 10,
+          "feature_flags": []
+        }
+      ]
+    },
+    {
+      "domain_id": "nuclear",
+      "domain_label": "Nuclear",
+      "icon_path": "assets/icons/nuclear.svg",
+      "theme_color": "#C0392B",
+      "ordering_index": 10,
+      "feature_flags": [],
+      "domain_tools": [],
+      "subdomains": [
+        {
+          "subdomain_id": "radioactivity",
+          "label": "Radioactivity",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 1,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "nuclear_reactions",
+          "label": "Nuclear Reactions",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 2,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "nuclear_structure",
+          "label": "Nuclear Structure",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 3,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "nuclear_energy",
+          "label": "Nuclear Energy",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 4,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "radiation_chemistry",
+          "label": "Radiation Chemistry",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 5,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "nuclear_medicine",
+          "label": "Nuclear Medicine",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 6,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "radiochemistry",
+          "label": "Radiochemistry",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 7,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "nuclear_safety",
+          "label": "Nuclear Safety",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 8,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "isotope_chemistry",
+          "label": "Isotope Chemistry",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 9,
+          "feature_flags": []
+        },
+        {
+          "subdomain_id": "nuclear_waste_management",
+          "label": "Nuclear Waste Management",
+          "icon_path": "assets/icons/subdomain.svg",
+          "ordering_index": 10,
+          "feature_flags": []
+        }
+      ]
+    }
+  ]
+}

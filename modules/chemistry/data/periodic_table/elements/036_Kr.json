@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "symbol": "Kr",
+  "name": "Krypton",
+  "atomic_number": 36,
+  "atomic_mass": 77.0,
+  "category": "Noble Gas",
+  "state": "GAS",
+  "electron_configuration": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6",
+  "protons": 36,
+  "neutrons": 41,
+  "electrons": 36,
+  "shells": [
+    2,
+    8,
+    18,
+    8
+  ],
+  "period": 4,
+  "group": 18,
+  "grid_row": 4,
+  "grid_column": 18,
+  "series": "main"
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "symbol": "Ac",
+  "name": "Actinium",
+  "atomic_number": 89,
+  "atomic_mass": 224.0,
+  "category": "Actinide",
+  "state": "SOLID",
+  "electron_configuration": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f14 5d10 6p6 7s2 5f1",
+  "protons": 89,
+  "neutrons": 135,
+  "electrons": 89,
+  "shells": [
+    2,
+    8,
+    18,
+    32,
+    19,
+    8,
+    2
+  ],
+  "period": 7,
+  "group": 3,
+  "grid_row": 7,
+  "grid_column": 3,
+  "series": "main"
+}

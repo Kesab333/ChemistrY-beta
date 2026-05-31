@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "categories": {
+    "Alkali Metal": {
+      "color": "#C96A4B"
+    },
+    "Alkaline Earth Metal": {
+      "color": "#D39A4A"
+    },
+    "Transition Metal": {
+      "color": "#5487C7"
+    },
+    "Post-transition Metal": {
+      "color": "#5A9A8C"
+    },
+    "Metalloid": {
+      "color": "#7E8E5C"
+    },
+    "Nonmetal": {
+      "color": "#7B63C8"
+    },
+    "Halogen": {
+      "color": "#C3587A"
+    },
+    "Noble Gas": {
+      "color": "#4B9FB7"
+    },
+    "Lanthanide": {
+      "color": "#A66DB5"
+    },
+    "Actinide": {
+      "color": "#B56A74"
+    }
+  },
+  "states": {
+    "SOLID": "#7C8798",
+    "LIQUID": "#4C8FE8",
+    "GAS": "#D75B5B",
+    "UNKNOWN": "#8C63D6"
+  }
+}

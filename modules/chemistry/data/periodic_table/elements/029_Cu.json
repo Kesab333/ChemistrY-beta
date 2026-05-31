@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "symbol": "Cu",
+  "name": "Copper",
+  "atomic_number": 29,
+  "atomic_mass": 63.546,
+  "category": "Transition Metal",
+  "state": "SOLID",
+  "electron_configuration": "1s2 2s2 2p6 3s2 3p6 4s2 3d9",
+  "protons": 29,
+  "neutrons": 35,
+  "electrons": 29,
+  "shells": [
+    2,
+    8,
+    17,
+    2
+  ],
+  "period": 4,
+  "group": 11,
+  "grid_row": 4,
+  "grid_column": 11,
+  "series": "main"
+}

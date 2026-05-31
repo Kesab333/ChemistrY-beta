@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "symbol": "Hg",
+  "name": "Mercury",
+  "atomic_number": 80,
+  "atomic_mass": 200.592,
+  "category": "Transition Metal",
+  "state": "LIQUID",
+  "electron_configuration": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f14 5d10",
+  "protons": 80,
+  "neutrons": 121,
+  "electrons": 80,
+  "shells": [
+    2,
+    8,
+    18,
+    32,
+    18,
+    2
+  ],
+  "period": 6,
+  "group": 12,
+  "grid_row": 6,
+  "grid_column": 12,
+  "series": "main"
+}

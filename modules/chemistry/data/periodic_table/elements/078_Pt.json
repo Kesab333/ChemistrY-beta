@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "symbol": "Pt",
+  "name": "Platinum",
+  "atomic_number": 78,
+  "atomic_mass": 178.0,
+  "category": "Transition Metal",
+  "state": "SOLID",
+  "electron_configuration": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f14 5d8",
+  "protons": 78,
+  "neutrons": 100,
+  "electrons": 78,
+  "shells": [
+    2,
+    8,
+    18,
+    32,
+    16,
+    2
+  ],
+  "period": 6,
+  "group": 10,
+  "grid_row": 6,
+  "grid_column": 10,
+  "series": "main"
+}

@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "symbol": "Ho",
+  "name": "Holmium",
+  "atomic_number": 67,
+  "atomic_mass": 153.0,
+  "category": "Lanthanide",
+  "state": "SOLID",
+  "electron_configuration": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f11",
+  "protons": 67,
+  "neutrons": 86,
+  "electrons": 67,
+  "shells": [
+    2,
+    8,
+    18,
+    29,
+    8,
+    2
+  ],
+  "period": 6,
+  "group": 3,
+  "grid_row": 8,
+  "grid_column": 13,
+  "series": "lanthanide"
+}

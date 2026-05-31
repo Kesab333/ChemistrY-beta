@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "symbol": "Ni",
+  "name": "Nickel",
+  "atomic_number": 28,
+  "atomic_mass": 60.0,
+  "category": "Transition Metal",
+  "state": "SOLID",
+  "electron_configuration": "1s2 2s2 2p6 3s2 3p6 4s2 3d8",
+  "protons": 28,
+  "neutrons": 32,
+  "electrons": 28,
+  "shells": [
+    2,
+    8,
+    16,
+    2
+  ],
+  "period": 4,
+  "group": 10,
+  "grid_row": 4,
+  "grid_column": 10,
+  "series": "main"
+}

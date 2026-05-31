@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "symbol": "Mg",
+  "name": "Magnesium",
+  "atomic_number": 12,
+  "atomic_mass": 24.305,
+  "category": "Alkaline Earth Metal",
+  "state": "SOLID",
+  "electron_configuration": "1s2 2s2 2p6 3s2",
+  "protons": 12,
+  "neutrons": 12,
+  "electrons": 12,
+  "shells": [
+    2,
+    8,
+    2
+  ],
+  "period": 3,
+  "group": 2,
+  "grid_row": 3,
+  "grid_column": 2,
+  "series": "main"
+}

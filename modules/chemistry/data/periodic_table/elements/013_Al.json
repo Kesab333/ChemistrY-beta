@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "symbol": "Al",
+  "name": "Aluminium",
+  "atomic_number": 13,
+  "atomic_mass": 26.982,
+  "category": "Post-transition Metal",
+  "state": "SOLID",
+  "electron_configuration": "1s2 2s2 2p6 3s2 3p1",
+  "protons": 13,
+  "neutrons": 14,
+  "electrons": 13,
+  "shells": [
+    2,
+    8,
+    3
+  ],
+  "period": 3,
+  "group": 13,
+  "grid_row": 3,
+  "grid_column": 13,
+  "series": "main"
+}

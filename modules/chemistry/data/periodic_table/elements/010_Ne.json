@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "symbol": "Ne",
+  "name": "Neon",
+  "atomic_number": 10,
+  "atomic_mass": 20.18,
+  "category": "Noble Gas",
+  "state": "GAS",
+  "electron_configuration": "1s2 2s2 2p6",
+  "protons": 10,
+  "neutrons": 10,
+  "electrons": 10,
+  "shells": [
+    2,
+    8
+  ],
+  "period": 2,
+  "group": 18,
+  "grid_row": 2,
+  "grid_column": 18,
+  "series": "main"
+}

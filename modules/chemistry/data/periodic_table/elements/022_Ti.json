@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "symbol": "Ti",
+  "name": "Titanium",
+  "atomic_number": 22,
+  "atomic_mass": 47.0,
+  "category": "Transition Metal",
+  "state": "SOLID",
+  "electron_configuration": "1s2 2s2 2p6 3s2 3p6 4s2 3d2",
+  "protons": 22,
+  "neutrons": 25,
+  "electrons": 22,
+  "shells": [
+    2,
+    8,
+    10,
+    2
+  ],
+  "period": 4,
+  "group": 4,
+  "grid_row": 4,
+  "grid_column": 4,
+  "series": "main"
+}

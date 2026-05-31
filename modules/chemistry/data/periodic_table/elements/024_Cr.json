@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "symbol": "Cr",
+  "name": "Chromium",
+  "atomic_number": 24,
+  "atomic_mass": 52.0,
+  "category": "Transition Metal",
+  "state": "SOLID",
+  "electron_configuration": "1s2 2s2 2p6 3s2 3p6 4s2 3d4",
+  "protons": 24,
+  "neutrons": 28,
+  "electrons": 24,
+  "shells": [
+    2,
+    8,
+    12,
+    2
+  ],
+  "period": 4,
+  "group": 6,
+  "grid_row": 4,
+  "grid_column": 6,
+  "series": "main"
+}

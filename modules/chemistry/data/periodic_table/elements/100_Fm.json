@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "symbol": "Fm",
+  "name": "Fermium",
+  "atomic_number": 100,
+  "atomic_mass": 252.0,
+  "category": "Actinide",
+  "state": "SOLID",
+  "electron_configuration": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f14 5d10 6p6 7s2 5f12",
+  "protons": 100,
+  "neutrons": 152,
+  "electrons": 100,
+  "shells": [
+    2,
+    8,
+    18,
+    32,
+    30,
+    8,
+    2
+  ],
+  "period": 7,
+  "group": 3,
+  "grid_row": 9,
+  "grid_column": 14,
+  "series": "actinide"
+}

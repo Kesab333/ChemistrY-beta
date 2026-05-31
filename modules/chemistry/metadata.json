@@ -1,0 +1,10 @@
+{
+  "id": "chemistry",
+  "name": "ChemistrY",
+  "display_name": "ChemistrY Simulation Software",
+  "version": "1.0.0",
+  "entry_point": "modules.chemistry.main:run",
+  "icon": "assets/icons/chemistry.png",
+  "license_product_code": "CHEMISTRY",
+  "enabled": true
+}

@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "symbol": "Br",
+  "name": "Bromine",
+  "atomic_number": 35,
+  "atomic_mass": 79.904,
+  "category": "Halogen",
+  "state": "LIQUID",
+  "electron_configuration": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p5",
+  "protons": 35,
+  "neutrons": 45,
+  "electrons": 35,
+  "shells": [
+    2,
+    8,
+    18,
+    7
+  ],
+  "period": 4,
+  "group": 17,
+  "grid_row": 4,
+  "grid_column": 17,
+  "series": "main"
+}

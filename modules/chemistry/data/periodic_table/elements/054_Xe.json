@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "symbol": "Xe",
+  "name": "Xenon",
+  "atomic_number": 54,
+  "atomic_mass": 131.293,
+  "category": "Noble Gas",
+  "state": "GAS",
+  "electron_configuration": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6",
+  "protons": 54,
+  "neutrons": 77,
+  "electrons": 54,
+  "shells": [
+    2,
+    8,
+    18,
+    18,
+    8
+  ],
+  "period": 5,
+  "group": 18,
+  "grid_row": 5,
+  "grid_column": 18,
+  "series": "main"
+}
